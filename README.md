@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Build Strong: Fitness Program Website
+
+A multi-page landing website for a fictional women's fitness and nutrition program, built as a portfolio project.
+
+**Live demo:** [build-strong-steel.vercel.app](https://build-strong-steel.vercel.app)
+
+> Demo project with fictional content. No real services are offered.
+
+## Preview
+
+![Home page](public/screenshots/home.png)
+![Programs page](public/screenshots/programs.png)
+
+## Features
+
+- Multi-page structure: Home, Programs, Nutrition, Contact
+- Hero section with a clear call to action
+- Program overview sections (nutrition plan, training plan, progress tracking)
+- Before/after transformation section
+- Responsive navigation with a mobile menu
+- Legal pages: Terms, Cookies, Privacy Policy, Dispute Resolution
+- [Add only what really works: e.g. "Contact form with validation"]
+
+## Tech Stack
+
+- Next.js (App Router)
+- React.js
+- JavaScript
+- [Tailwind CSS: keep only if you used it in this project]
+- ESLint
+- Deployed on Vercel
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+git clone https://github.com/dnc0298/build-strong.git
+cd build-strong
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## What I Learned
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Designing and building a coherent visual system from a graphic design background
+- Building responsive layouts and a mobile navigation menu in React
+- Organizing pages and components in a Next.js project
+- Deploying a project to Vercel
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Adrian-Daniel Cheța**
+Junior Front-End Developer | [Portfolio](https://behance.net/chetadaniel) | [GitHub](https://github.com/dnc0298)
